@@ -1,3 +1,9 @@
+---
+title: "Professional Self-Assessment"
+---
+
+{% include nav.html %}
+
 # Professional Self-Assessment
 
 Chris Helm  
@@ -5,6 +11,8 @@ Southern New Hampshire University
 CSS499 Computer Science Capstone  
 Ramsey Kraya  
 December 11, 2026
+
+**Word version:** [Download (.docx)](Word_Documents/Helm%20Christopher%20Professional%20Self-Assessment.docx)
 
 ## Introduction
 

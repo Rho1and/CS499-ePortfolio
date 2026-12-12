@@ -1,3 +1,9 @@
+---
+title: "Enhancement Three: Databases"
+---
+
+{% include nav.html %}
+
 # Enhancement Three: Databases
 
 Chris Helm  
@@ -5,6 +11,8 @@ Southern New Hampshire University
 CSS499 Computer Science Capstone  
 Ramsey Kraya  
 December 5, 2026
+
+**Code:** [Enhancement 3 source]({{ site.github.repository_url }}/tree/main/Enhancement_3/CSS499_Capstone) · **Word version:** [Download (.docx)](Word_Documents/Helm%20Christopher%20Narrative%203.docx)
 
 ## The Artifact
 

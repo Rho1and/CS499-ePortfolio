@@ -1,3 +1,9 @@
+---
+title: "Enhancement Two: Algorithms and Data Structures"
+---
+
+{% include nav.html %}
+
 # Enhancement Two: Algorithms and Data Structures
 
 Chris Helm  
@@ -5,6 +11,8 @@ Southern New Hampshire University
 CSS499 Computer Science Capstone  
 Ramsey Kraya  
 November 29, 2026
+
+**Code:** [Enhancement 2 source]({{ site.github.repository_url }}/tree/main/Enhancement_2/CSS499_Capstone) · **Word version:** [Download (.docx)](Word_Documents/Helm%20Christopher%20Narrative%202.docx)
 
 ## The Artifact
 

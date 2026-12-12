@@ -1,3 +1,9 @@
+---
+title: "Enhancement One: Software Design and Engineering"
+---
+
+{% include nav.html %}
+
 # Enhancement One: Software Design and Engineering
 
 Chris Helm  
@@ -5,6 +11,8 @@ Southern New Hampshire University
 CSS499 Computer Science Capstone  
 Ramsey Kraya  
 November 11, 2026
+
+**Code:** [Original program]({{ site.github.repository_url }}/blob/main/Original/CSS499_Capstone/Main.cpp) · [Enhancement 1 source]({{ site.github.repository_url }}/tree/main/Enhancement_1/CSS499_Capstone) · **Word version:** [Download (.docx)](Word_Documents/Helm%20Christopher%20Narrative%201.docx)
 
 ## The Artifact
 
