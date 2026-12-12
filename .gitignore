@@ -1,0 +1,10 @@
+build/
+cmake-build*/
+.vs/
+x64/
+Debug/
+Release/
+*.exe
+*.o
+*.obj
+*.db

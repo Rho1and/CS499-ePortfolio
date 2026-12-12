@@ -1,0 +1,27 @@
+dataset,n,method,partitions,extract_ms,build_ms,first_sort_ms,sort_ms,total_ms,comparisons_per_key,partitions_used,largest_partition
+uniform course numbers,10000,std::sort (records),0,-1,-1,-1,2.94606,2.94606,16.1814,0,0
+uniform course numbers,10000,PartitionSort (2 letters),676,0.059283,0.018527,2.21832,1.32706,1.40487,2.7884,676,29
+uniform course numbers,10000,PartitionSort (4 letters),456976,0.088426,68.1731,36.0021,31.7196,99.9811,0.0118,9882,2
+uniform course numbers,100000,std::sort (records),0,-1,-1,-1,36.5407,36.5407,19.7156,0,0
+uniform course numbers,100000,PartitionSort (2 letters),676,0.621982,0.018511,37.5927,29.1919,29.8324,5.98003,676,185
+uniform course numbers,100000,PartitionSort (4 letters),456976,0.947535,68.2824,63.5522,54.8786,124.108,0.10653,89838,5
+uniform course numbers,1000000,std::sort (records),0,-1,-1,-1,446.983,446.983,24.2595,0,0
+uniform course numbers,1000000,PartitionSort (2 letters),676,10.273,0.018172,1021.09,963.637,973.928,9.35063,676,1583
+uniform course numbers,1000000,PartitionSort (4 letters),456976,12.0642,46.2219,587.797,547.067,605.353,0.861809,405844,11
+all numbers start with CS,10000,std::sort (records),0,-1,-1,-1,3.74197,3.74197,15.5066,0,0
+all numbers start with CS,10000,PartitionSort (2 letters),676,0.100688,0.025462,3.85992,3.41577,3.54192,12.0964,1,10000
+all numbers start with CS,10000,PartitionSort (4 letters),456976,0.122847,49.9249,49.1418,43.5055,93.5532,2.8063,676,27
+all numbers start with CS,100000,std::sort (records),0,-1,-1,-1,36.6964,36.6964,19.5578,0,0
+all numbers start with CS,100000,PartitionSort (2 letters),676,0.605284,0.018427,55.7892,46.3522,46.9759,15.5354,1,100000
+all numbers start with CS,100000,PartitionSort (4 letters),456976,1.01382,46.04,71.6643,65.6158,112.67,5.98475,676,187
+loading,1000,sort the list after every insert,0,-1,-1,-1,143.157,143.157,0,0,0
+loading,1000,sorted vector (binary search and shift),0,-1,-1,-1,4.75543,4.75543,0,0,0
+loading,1000,repository (hash inserts then one sort),0,-1,-1,-1,0.344082,0.344082,0,0,0
+loading,5000,sort the list after every insert,0,-1,-1,-1,4624.08,4624.08,0,0,0
+loading,5000,sorted vector (binary search and shift),0,-1,-1,-1,136.822,136.822,0,0,0
+loading,5000,repository (hash inserts then one sort),0,-1,-1,-1,1.82113,1.82113,0,0,0
+loading,20000,sorted vector (binary search and shift),0,-1,-1,-1,2049.33,2049.33,0,0,0
+loading,20000,repository (hash inserts then one sort),0,-1,-1,-1,9.15407,9.15407,0,0,0
+loading,100000,sorted vector (binary search and shift),0,-1,-1,-1,49605.1,49605.1,0,0,0
+loading,100000,repository (hash inserts then one sort),0,-1,-1,-1,78.9172,78.9172,0,0,0
+loading,1000000,repository (hash inserts then one sort),0,-1,-1,-1,1934.59,1934.59,0,0,0

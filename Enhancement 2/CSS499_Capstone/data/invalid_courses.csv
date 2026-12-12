@@ -1,0 +1,9 @@
+CSCI100,Introduction to Computer Science
+CSCI200,Data Structures,CSCI101
+CSCI201,,CSCI100
+csci300,Algorithms,CSCI200
+CSCI350,Operating Systems,CSCI350
+CSCI400,Software Architecture,CSCI500
+CSCI500,Systems Capstone,CSCI400
+CSCI100,Duplicate Of The First Line
+JUSTONEFIELD

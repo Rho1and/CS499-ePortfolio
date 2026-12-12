@@ -1,0 +1,4 @@
+CSCI100,Introduction to Computer Science
+CSCI300,Algorithms,CSCI100
+CSCI400,Software Architecture,CSCI500
+CSCI500,Systems Capstone,CSCI400

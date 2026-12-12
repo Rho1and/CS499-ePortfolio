@@ -1,0 +1,12 @@
+MATH101,Calculus I
+MATH201,Discrete Mathematics,MATH101
+CSCI100,Introduction to Computer Science
+CSCI101,Introduction to Programming in C++,CSCI100
+CSCI200,Data Structures,CSCI101
+CSCI201,Computer Organization,CSCI101
+CSCI300,Introduction to Algorithms,CSCI200,MATH201
+CSCI301,Advanced Programming in C++,CSCI200
+CSCI350,Operating Systems,CSCI201,CSCI300
+CSCI400,Software Architecture,CSCI301
+CSCI450,Database Systems,CSCI300
+CSCI499,Computer Science Capstone,CSCI350,CSCI400,CSCI450
