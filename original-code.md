@@ -51,7 +51,9 @@ public:
 	  bool operator==(const Course& other) const;
 
 };
+```
 
+```cpp
 // Default constructor
 Course::Course() : courseNumber(""), courseName("") {
 	  this->prerequisites = vector<string>();
@@ -67,7 +69,9 @@ Course::Course(string coursenumber, string coursename, vector<string> prereqs = 
 Course::~Course() {
 
 }
+```
 
+```cpp
 // // Accessors
 string Course::getCourseNumber() {
 	  return this->courseNumber;
@@ -80,7 +84,9 @@ string Course::getCourseName() {
 vector<string> Course::getPrerequisites() {
 	  return this->prerequisites;
 }
+```
 
+```cpp
 // Returns formatted string representation of the course
 string Course::toString() {
 	  string str = this->courseNumber + ", " + this->courseName;
@@ -103,7 +109,9 @@ bool Course::operator<(const Course& other) const {
 bool Course::operator==(const Course& other) const {
 	  return this->courseNumber == other.courseNumber;
 }
+```
 
+```cpp
 /*
  * Class: CourseList
  * -----------------
@@ -130,7 +138,9 @@ public:
 	  bool Remove(const string& courseNumber);	// Removes a course by number
 	  void Print();								// Prints all courses
 };
+```
 
+```cpp
 // Default constructor
 CourseList::CourseList() {
 	  this->courseList = vector<Course>();
@@ -140,7 +150,9 @@ CourseList::CourseList() {
 CourseList::~CourseList() {
 
 }
+```
 
+```cpp
 // Performs merge sort on the internal course list
 void CourseList::Sort() {
 	  vector<Course> copy = this->courseList;
@@ -158,7 +170,9 @@ Course CourseList::Find(const string& courseNumber) {
 	  int index = BinarySearch(courseNumber, 0, this->courseList.size());
 	  return index >= 0 ? this->courseList.at(index) : Course();
 }
+```
 
+```cpp
 // Removes a course by number if it exists
 bool CourseList::Remove(const string& courseNumber) {
 	  int index = BinarySearch(courseNumber, 0, this->courseList.size());
@@ -185,7 +199,9 @@ void CourseList::Print() {
 			cout << this->courseList.at(i).toString() << endl;
 	  }
 }
+```
 
+```cpp
 /*
  * Function: Merge
  * ---------------
@@ -226,7 +242,9 @@ void CourseList::Merge(vector<Course>* copy, int begin, int mid, int end) {
 			this->courseList.at(i) = copy->at(i);
 	  }
 }
+```
 
+```cpp
 /*
  * Method: MergeSort
  * -------------------
@@ -254,7 +272,9 @@ void CourseList::MergeSort(vector<Course>* copy, int begin, int end) {
 	  // merge the sorted lists into a sorted list
 	  Merge(copy, begin, mid, end);
 }
+```
 
+```cpp
 /*
  * Function: BinarySearch
  * ----------------------
@@ -283,7 +303,9 @@ int CourseList::BinarySearch(const string& courseNumber, int begin, int end) {
 	  else
 			return courseNumber < course ? BinarySearch(courseNumber, begin, mid) : BinarySearch(courseNumber, mid + 1, end);
 }
+```
 
+```cpp
 /*
  * Function: loadData
  * ------------------
@@ -371,7 +393,9 @@ bool loadData(CourseList* list, string filename) {
 	  cout << "File loaded successfully." << endl << endl;
 	  return true;
 }
+```
 
+```cpp
 /*
  * Function: main
  * --------------
