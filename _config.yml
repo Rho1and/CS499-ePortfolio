@@ -1,7 +1,7 @@
 title: Chris Helm | CS 499 ePortfolio
 description: Computer science capstone ePortfolio, Southern New Hampshire University
 lang: en-US
-theme: jekyll-theme-hacker
+theme: jekyll-theme-midnight
 show_downloads: false
 exclude:
   - Original
